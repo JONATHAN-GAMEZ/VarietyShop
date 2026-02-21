@@ -1,0 +1,35 @@
+@media(max-width: 991px) {
+    .cart-icon{
+        display: none;
+    }
+    .cart-link{
+        text-decoration: none;
+        color: white;
+        transition: 0.5s all ease;
+    }
+    .cart-link:hover{
+        color:whitesmoke;
+    }
+}
+@media (min-width: 992px){
+    .cart-link{
+       display: none;
+    }
+}
+.container-fluid{
+    background-color: #234268;
+    border-radius: 10px;
+} 
+.navbar-brand{
+    font-family: "Martian Mono", serif;
+    color: white;
+    font-weight: 700;
+} 
+.navbar{
+    padding: 0 0 10px 0;
+    
+}
+.cart-link , .nav-link{
+    font-family: "Martian Mono", serif;
+    font-weight: 600;
+}
